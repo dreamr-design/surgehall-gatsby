@@ -71,6 +71,7 @@ export default function Page({ location }) {
               <li>Your own strap to keep</li>
               <li>Monthly body composition scan</li>
               <li>Two guest passes a month</li>
+              <li>Recovery room: sauna and cold plunge</li>
             </ul>
             <a className="btn" href="/contact/">Go unlimited <span className="arr" aria-hidden="true">&rarr;</span></a>
           </article>
@@ -84,7 +85,7 @@ export default function Page({ location }) {
               <li>Two 1:1 coaching sessions a month</li>
               <li>Zones set from a threshold test</li>
               <li>A fresh twelve-week program</li>
-              <li>Recovery room: sauna and cold plunge</li>
+              <li>Four guest passes a month</li>
             </ul>
             <a className="btn btn--ghost" href="/contact/">Book an assessment</a>
           </article>
